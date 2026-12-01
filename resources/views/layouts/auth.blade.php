@@ -28,7 +28,7 @@
         <span class="brand-logo"><i class="bi bi-wrench-adjustable-circle-fill"></i></span>
         <h1>Book a trusted mechanic,<br>without the waiting around.</h1>
         <ul class="list-unstyled fs-6 mb-0">
-            <li><i class="bi bi-geo-alt-fill me-2"></i>Find the mechanic nearest to youuuuu</li>
+            <li><i class="bi bi-geo-alt-fill me-2"></i>Find the mechanic nearest to you</li>
             <li><i class="bi bi-calendar2-check-fill me-2"></i>See the day and time before they arrive</li>
             <li><i class="bi bi-bell-fill me-2"></i>Get notified at every step</li>
             <li><i class="bi bi-star-fill me-2"></i>Rate the service when it's done</li>
